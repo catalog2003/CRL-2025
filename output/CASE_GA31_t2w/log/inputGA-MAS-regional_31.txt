@@ -1,0 +1,1 @@
+/home/n/CRL-2025-MAS/dataset/CASE_GA31_t2w.nii.gz 31

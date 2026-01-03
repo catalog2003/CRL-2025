@@ -1,0 +1,1 @@
+sh /home/n/CRL-2025-MAS/output/tools/seg.sh -a /home/n/CRL-2025-MAS/output/tools/tlist.txt -l tissue tissueWMZ regional -p MAS-tissueWMZ /home/n/CRL-2025-MAS/output/CASE_GA27_t2w/log/inputGA-MAS-tissueWMZ_27.txt /home/n/CRL-2025-MAS/output 8

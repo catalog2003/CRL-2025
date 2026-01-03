@@ -1,0 +1,543 @@
+[12:31:47.834] Namespace(cfg='config.yml', n_gpu=2, deterministic=1, seed=1234, device='cuda')
+[12:31:47.834] <utils.Config object at 0x0000025194A48130>
+[16:22:25.971] Namespace(cfg='config.yml', n_gpu=2, deterministic=1, seed=1234, device='cuda')
+[16:22:25.971] <utils.Config object at 0x000002780115B580>
+[16:23:26.448] Namespace(cfg='config.yml', n_gpu=2, deterministic=1, seed=1234, device='cuda')
+[16:23:26.448] <utils.Config object at 0x0000028BC374B580>
+[16:33:11.662] Namespace(cfg='config.yml', n_gpu=2, deterministic=1, seed=1234, device='cuda')
+[16:33:11.662] <utils.Config object at 0x000002DCB955B580>
+[16:33:50.678] Namespace(cfg='./config.yml', n_gpu=2, deterministic=1, seed=1234, device='cuda')
+[16:33:50.678] <utils.Config object at 0x000001D894522C20>
+[16:41:03.473] Namespace(cfg='./config.yml', n_gpu=2, deterministic=1, seed=1234, device='cuda')
+[16:41:03.473] <utils.Config object at 0x0000016509812C20>
+[16:43:13.260] Namespace(cfg='./config.yml', n_gpu=2, deterministic=1, seed=1234, device='cuda')
+[16:43:13.260] <utils.Config object at 0x000001EDB9232C50>
+[16:44:24.377] Namespace(cfg='./config.yml', n_gpu=2, deterministic=1, seed=1234, device='cuda')
+[16:44:24.377] <utils.Config object at 0x0000019658106C50>
+[17:12:16.000] Namespace(cfg='config.yml', n_gpu=2, deterministic=1, seed=1234, device='cuda')
+[17:12:16.000] <utils.Config object at 0x0000029368A6F9B0>
+[17:12:43.467] ------------------------------training starts------------------------------
+[18:14:28.948] Namespace(cfg='config.yml', n_gpu=2, deterministic=1, seed=1234, device='cuda')
+[18:14:28.949] <utils.Config object at 0x0000027D41A2BB00>
+[18:15:00.584] ------------------------------training starts------------------------------
+[18:18:31.348] epoch 1 average loss: 1.6635
+[18:19:57.636] epoch 2 average loss: 1.4521
+[18:20:11.722] epoch 2 average validation dice: 0.1062 average validation loss: 1.3404
+[18:20:11.767] saved model at current epoch: 2, current best mean dice: 0.1062 at epoch: 2 validation_loss:1.3404
+[18:22:09.590] epoch 3 average loss: 1.2634
+[18:24:09.606] epoch 4 average loss: 1.1047
+[18:24:15.784] epoch 4 average validation dice: 0.1345 average validation loss: 1.0300
+[18:24:15.832] saved model at current epoch: 4, current best mean dice: 0.1345 at epoch: 4 validation_loss:1.0300
+[18:26:15.062] epoch 5 average loss: 0.9875
+[18:28:13.276] epoch 6 average loss: 0.9006
+[18:28:19.458] epoch 6 average validation dice: 0.1593 average validation loss: 0.8600
+[18:28:19.504] saved model at current epoch: 6, current best mean dice: 0.1593 at epoch: 6 validation_loss:0.8600
+[18:30:18.941] epoch 7 average loss: 0.8387
+[18:32:17.455] epoch 8 average loss: 0.7905
+[18:32:23.642] epoch 8 average validation dice: 0.1876 average validation loss: 0.7654
+[18:32:23.693] saved model at current epoch: 8, current best mean dice: 0.1876 at epoch: 8 validation_loss:0.7654
+[18:34:22.054] epoch 9 average loss: 0.7519
+[18:35:57.587] epoch 10 average loss: 0.7253
+[18:35:58.682] epoch 10 average validation dice: 0.2119 average validation loss: 0.7091
+[18:35:58.704] saved model at current epoch: 10, current best mean dice: 0.2119 at epoch: 10 validation_loss:0.7091
+[18:35:58.729] train completed in 1258.1435 seconds best_metric: 0.2119 at epoch: 10
+[18:41:51.897] Namespace(cfg='config.yml', n_gpu=2, deterministic=1, seed=1234, device='cuda')
+[18:41:51.897] <utils.Config object at 0x000001A9E09AD370>
+[18:42:23.349] ------------------------------training starts------------------------------
+[18:44:04.594] epoch 1 average loss: 1.6330
+[18:44:40.995] epoch 2 average loss: 1.3969
+[18:44:46.623] epoch 2 average validation dice: 0.1104 average validation loss: 1.2794
+[18:44:46.652] saved model at current epoch: 2, current best mean dice: 0.1104 at epoch: 2 validation_loss:1.2794
+[18:45:53.499] epoch 3 average loss: 1.2040
+[18:46:59.973] epoch 4 average loss: 1.0477
+[18:47:01.901] epoch 4 average validation dice: 0.1242 average validation loss: 0.9793
+[18:47:01.923] saved model at current epoch: 4, current best mean dice: 0.1242 at epoch: 4 validation_loss:0.9793
+[18:48:08.165] epoch 5 average loss: 0.9414
+[18:49:14.037] epoch 6 average loss: 0.8625
+[18:49:15.969] epoch 6 average validation dice: 0.1587 average validation loss: 0.8272
+[18:49:15.994] saved model at current epoch: 6, current best mean dice: 0.1587 at epoch: 6 validation_loss:0.8272
+[18:50:21.632] epoch 7 average loss: 0.8085
+[18:51:27.830] epoch 8 average loss: 0.7662
+[18:51:29.734] epoch 8 average validation dice: 0.1978 average validation loss: 0.7445
+[18:51:29.758] saved model at current epoch: 8, current best mean dice: 0.1978 at epoch: 8 validation_loss:0.7445
+[18:52:35.900] epoch 9 average loss: 0.7325
+[18:53:42.761] epoch 10 average loss: 0.7097
+[18:53:44.677] epoch 10 average validation dice: 0.2556 average validation loss: 0.6897
+[18:53:44.698] saved model at current epoch: 10, current best mean dice: 0.2556 at epoch: 10 validation_loss:0.6897
+[18:54:51.106] epoch 11 average loss: 0.6805
+[18:55:57.315] epoch 12 average loss: 0.6658
+[18:55:59.217] epoch 12 average validation dice: 0.3266 average validation loss: 0.6522
+[18:55:59.239] saved model at current epoch: 12, current best mean dice: 0.3266 at epoch: 12 validation_loss:0.6522
+[18:57:05.126] epoch 13 average loss: 0.6462
+[18:58:11.684] epoch 14 average loss: 0.6324
+[18:58:13.566] epoch 14 average validation dice: 0.3880 average validation loss: 0.6201
+[18:58:13.586] saved model at current epoch: 14, current best mean dice: 0.3880 at epoch: 14 validation_loss:0.6201
+[18:59:19.165] epoch 15 average loss: 0.6240
+[19:00:25.280] epoch 16 average loss: 0.6101
+[19:00:27.163] epoch 16 average validation dice: 0.4135 average validation loss: 0.5996
+[19:00:27.184] saved model at current epoch: 16, current best mean dice: 0.4135 at epoch: 16 validation_loss:0.5996
+[19:01:32.972] epoch 17 average loss: 0.5998
+[19:02:38.788] epoch 18 average loss: 0.5886
+[19:02:40.677] epoch 18 average validation dice: 0.4636 average validation loss: 0.5821
+[19:02:40.698] saved model at current epoch: 18, current best mean dice: 0.4636 at epoch: 18 validation_loss:0.5821
+[19:03:46.547] epoch 19 average loss: 0.5786
+[19:04:52.615] epoch 20 average loss: 0.5697
+[19:04:54.513] epoch 20 average validation dice: 0.5094 average validation loss: 0.5608
+[19:04:54.535] saved model at current epoch: 20, current best mean dice: 0.5094 at epoch: 20 validation_loss:0.5608
+[19:06:00.304] epoch 21 average loss: 0.5656
+[19:07:06.810] epoch 22 average loss: 0.5590
+[19:07:08.710] epoch 22 average validation dice: 0.5375 average validation loss: 0.5457
+[19:07:08.732] saved model at current epoch: 22, current best mean dice: 0.5375 at epoch: 22 validation_loss:0.5457
+[19:08:14.688] epoch 23 average loss: 0.5480
+[19:09:21.263] epoch 24 average loss: 0.5444
+[19:09:23.162] epoch 24 average validation dice: 0.5741 average validation loss: 0.5304
+[19:09:23.183] saved model at current epoch: 24, current best mean dice: 0.5741 at epoch: 24 validation_loss:0.5304
+[19:10:29.516] epoch 25 average loss: 0.5348
+[19:11:36.161] epoch 26 average loss: 0.5315
+[19:11:38.089] epoch 26 average validation dice: 0.6186 average validation loss: 0.5208
+[19:11:38.114] saved model at current epoch: 26, current best mean dice: 0.6186 at epoch: 26 validation_loss:0.5208
+[19:12:44.475] epoch 27 average loss: 0.5185
+[19:13:50.961] epoch 28 average loss: 0.5261
+[19:13:52.888] epoch 28 average validation dice: 0.6149 average validation loss: 0.5146
+[19:15:00.137] epoch 29 average loss: 0.5230
+[19:16:06.948] epoch 30 average loss: 0.5152
+[19:16:08.840] epoch 30 average validation dice: 0.6297 average validation loss: 0.5047
+[19:16:08.860] saved model at current epoch: 30, current best mean dice: 0.6297 at epoch: 30 validation_loss:0.5047
+[19:17:15.939] epoch 31 average loss: 0.5161
+[19:18:22.353] epoch 32 average loss: 0.5097
+[19:18:24.258] epoch 32 average validation dice: 0.6437 average validation loss: 0.5015
+[19:18:24.281] saved model at current epoch: 32, current best mean dice: 0.6437 at epoch: 32 validation_loss:0.5015
+[19:19:30.989] epoch 33 average loss: 0.5098
+[19:20:37.248] epoch 34 average loss: 0.4994
+[19:20:39.146] epoch 34 average validation dice: 0.6577 average validation loss: 0.4925
+[19:20:39.166] saved model at current epoch: 34, current best mean dice: 0.6577 at epoch: 34 validation_loss:0.4925
+[19:21:45.289] epoch 35 average loss: 0.5007
+[19:22:51.422] epoch 36 average loss: 0.4934
+[19:22:53.323] epoch 36 average validation dice: 0.6733 average validation loss: 0.4852
+[19:22:53.343] saved model at current epoch: 36, current best mean dice: 0.6733 at epoch: 36 validation_loss:0.4852
+[19:24:00.121] epoch 37 average loss: 0.4894
+[19:25:06.720] epoch 38 average loss: 0.4881
+[19:25:08.611] epoch 38 average validation dice: 0.6475 average validation loss: 0.4987
+[19:26:14.652] epoch 39 average loss: 0.4933
+[19:27:20.862] epoch 40 average loss: 0.4870
+[19:27:22.773] epoch 40 average validation dice: 0.6595 average validation loss: 0.4839
+[19:28:29.086] epoch 41 average loss: 0.4834
+[19:29:35.110] epoch 42 average loss: 0.4804
+[19:29:37.015] epoch 42 average validation dice: 0.6784 average validation loss: 0.4764
+[19:29:37.037] saved model at current epoch: 42, current best mean dice: 0.6784 at epoch: 42 validation_loss:0.4764
+[19:30:42.808] epoch 43 average loss: 0.4801
+[19:31:48.959] epoch 44 average loss: 0.4763
+[19:31:50.863] epoch 44 average validation dice: 0.6963 average validation loss: 0.4710
+[19:31:50.887] saved model at current epoch: 44, current best mean dice: 0.6963 at epoch: 44 validation_loss:0.4710
+[19:32:56.842] epoch 45 average loss: 0.4753
+[19:34:03.135] epoch 46 average loss: 0.4736
+[19:34:05.037] epoch 46 average validation dice: 0.7008 average validation loss: 0.4696
+[19:34:05.060] saved model at current epoch: 46, current best mean dice: 0.7008 at epoch: 46 validation_loss:0.4696
+[19:35:11.176] epoch 47 average loss: 0.4738
+[19:36:18.211] epoch 48 average loss: 0.4674
+[19:36:20.127] epoch 48 average validation dice: 0.6930 average validation loss: 0.4712
+[19:37:26.792] epoch 49 average loss: 0.4675
+[19:38:33.301] epoch 50 average loss: 0.4679
+[19:38:35.216] epoch 50 average validation dice: 0.7038 average validation loss: 0.4664
+[19:38:35.240] saved model at current epoch: 50, current best mean dice: 0.7038 at epoch: 50 validation_loss:0.4664
+[19:39:42.181] epoch 51 average loss: 0.4689
+[19:40:48.164] epoch 52 average loss: 0.4660
+[19:40:50.072] epoch 52 average validation dice: 0.6987 average validation loss: 0.4698
+[19:41:56.734] epoch 53 average loss: 0.4711
+[19:43:02.593] epoch 54 average loss: 0.4644
+[19:43:04.482] epoch 54 average validation dice: 0.7194 average validation loss: 0.4597
+[19:43:04.504] saved model at current epoch: 54, current best mean dice: 0.7194 at epoch: 54 validation_loss:0.4597
+[19:44:10.802] epoch 55 average loss: 0.4642
+[19:45:17.011] epoch 56 average loss: 0.4643
+[19:45:18.901] epoch 56 average validation dice: 0.6785 average validation loss: 0.4736
+[19:46:25.104] epoch 57 average loss: 0.4596
+[19:47:31.047] epoch 58 average loss: 0.4654
+[19:47:32.952] epoch 58 average validation dice: 0.7128 average validation loss: 0.4604
+[19:48:39.520] epoch 59 average loss: 0.4603
+[19:49:45.554] epoch 60 average loss: 0.4537
+[19:49:47.457] epoch 60 average validation dice: 0.7174 average validation loss: 0.4585
+[19:50:53.302] epoch 61 average loss: 0.4550
+[19:51:59.095] epoch 62 average loss: 0.4581
+[19:52:00.994] epoch 62 average validation dice: 0.7157 average validation loss: 0.4564
+[19:53:06.797] epoch 63 average loss: 0.4527
+[19:54:12.942] epoch 64 average loss: 0.4533
+[19:54:14.841] epoch 64 average validation dice: 0.7175 average validation loss: 0.4584
+[19:55:20.872] epoch 65 average loss: 0.4552
+[19:56:27.736] epoch 66 average loss: 0.4586
+[19:56:29.655] epoch 66 average validation dice: 0.7252 average validation loss: 0.4569
+[19:56:29.680] saved model at current epoch: 66, current best mean dice: 0.7252 at epoch: 66 validation_loss:0.4569
+[19:57:35.355] epoch 67 average loss: 0.4526
+[19:58:41.386] epoch 68 average loss: 0.4561
+[19:58:43.265] epoch 68 average validation dice: 0.7219 average validation loss: 0.4570
+[19:59:49.094] epoch 69 average loss: 0.4462
+[20:00:54.921] epoch 70 average loss: 0.4526
+[20:00:56.816] epoch 70 average validation dice: 0.7370 average validation loss: 0.4495
+[20:00:56.838] saved model at current epoch: 70, current best mean dice: 0.7370 at epoch: 70 validation_loss:0.4495
+[20:02:03.358] epoch 71 average loss: 0.4503
+[20:03:09.937] epoch 72 average loss: 0.4486
+[20:03:11.842] epoch 72 average validation dice: 0.7281 average validation loss: 0.4516
+[20:04:17.417] epoch 73 average loss: 0.4451
+[20:05:23.251] epoch 74 average loss: 0.4448
+[20:05:25.157] epoch 74 average validation dice: 0.7379 average validation loss: 0.4483
+[20:05:25.181] saved model at current epoch: 74, current best mean dice: 0.7379 at epoch: 74 validation_loss:0.4483
+[20:06:31.198] epoch 75 average loss: 0.4480
+[20:07:37.528] epoch 76 average loss: 0.4521
+[20:07:39.447] epoch 76 average validation dice: 0.7413 average validation loss: 0.4479
+[20:07:39.469] saved model at current epoch: 76, current best mean dice: 0.7413 at epoch: 76 validation_loss:0.4479
+[20:08:45.861] epoch 77 average loss: 0.4495
+[20:09:52.073] epoch 78 average loss: 0.4462
+[20:09:53.992] epoch 78 average validation dice: 0.7330 average validation loss: 0.4496
+[20:10:59.939] epoch 79 average loss: 0.4495
+[20:12:05.942] epoch 80 average loss: 0.4460
+[20:12:07.886] epoch 80 average validation dice: 0.7288 average validation loss: 0.4541
+[20:13:14.319] epoch 81 average loss: 0.4482
+[20:14:20.522] epoch 82 average loss: 0.4412
+[20:14:22.406] epoch 82 average validation dice: 0.7377 average validation loss: 0.4482
+[20:15:28.796] epoch 83 average loss: 0.4421
+[20:16:34.463] epoch 84 average loss: 0.4476
+[20:16:36.360] epoch 84 average validation dice: 0.7402 average validation loss: 0.4471
+[20:17:42.612] epoch 85 average loss: 0.4393
+[20:18:48.882] epoch 86 average loss: 0.4422
+[20:18:50.790] epoch 86 average validation dice: 0.7453 average validation loss: 0.4457
+[20:18:50.812] saved model at current epoch: 86, current best mean dice: 0.7453 at epoch: 86 validation_loss:0.4457
+[20:19:56.868] epoch 87 average loss: 0.4410
+[20:21:03.425] epoch 88 average loss: 0.4441
+[20:21:05.325] epoch 88 average validation dice: 0.7368 average validation loss: 0.4453
+[20:22:11.385] epoch 89 average loss: 0.4417
+[20:23:17.821] epoch 90 average loss: 0.4401
+[20:23:19.724] epoch 90 average validation dice: 0.7460 average validation loss: 0.4445
+[20:23:19.747] saved model at current epoch: 90, current best mean dice: 0.7460 at epoch: 90 validation_loss:0.4445
+[20:24:26.095] epoch 91 average loss: 0.4410
+[20:25:32.554] epoch 92 average loss: 0.4422
+[20:25:34.472] epoch 92 average validation dice: 0.7452 average validation loss: 0.4445
+[20:26:40.258] epoch 93 average loss: 0.4401
+[20:27:46.340] epoch 94 average loss: 0.4465
+[20:27:48.265] epoch 94 average validation dice: 0.7487 average validation loss: 0.4437
+[20:27:48.288] saved model at current epoch: 94, current best mean dice: 0.7487 at epoch: 94 validation_loss:0.4437
+[20:28:54.297] epoch 95 average loss: 0.4426
+[20:30:00.341] epoch 96 average loss: 0.4365
+[20:30:02.257] epoch 96 average validation dice: 0.7504 average validation loss: 0.4430
+[20:30:02.278] saved model at current epoch: 96, current best mean dice: 0.7504 at epoch: 96 validation_loss:0.4430
+[20:31:08.043] epoch 97 average loss: 0.4398
+[20:32:13.965] epoch 98 average loss: 0.4383
+[20:32:15.869] epoch 98 average validation dice: 0.7444 average validation loss: 0.4438
+[20:33:22.344] epoch 99 average loss: 0.4407
+[20:34:35.264] epoch 100 average loss: 0.4363
+[20:34:38.423] epoch 100 average validation dice: 0.7479 average validation loss: 0.4425
+[20:35:45.250] epoch 101 average loss: 0.4337
+[20:36:53.292] epoch 102 average loss: 0.4309
+[20:36:55.311] epoch 102 average validation dice: 0.7496 average validation loss: 0.4422
+[20:38:02.732] epoch 103 average loss: 0.4363
+[20:39:12.643] epoch 104 average loss: 0.4319
+[20:39:14.679] epoch 104 average validation dice: 0.7505 average validation loss: 0.4430
+[20:39:14.707] saved model at current epoch: 104, current best mean dice: 0.7505 at epoch: 104 validation_loss:0.4430
+[20:40:26.554] epoch 105 average loss: 0.4309
+[20:41:40.448] epoch 106 average loss: 0.4377
+[20:41:42.535] epoch 106 average validation dice: 0.7571 average validation loss: 0.4399
+[20:41:42.562] saved model at current epoch: 106, current best mean dice: 0.7571 at epoch: 106 validation_loss:0.4399
+[20:42:50.169] epoch 107 average loss: 0.4334
+[20:44:35.503] epoch 108 average loss: 0.4351
+[20:44:42.272] epoch 108 average validation dice: 0.7604 average validation loss: 0.4394
+[20:44:42.305] saved model at current epoch: 108, current best mean dice: 0.7604 at epoch: 108 validation_loss:0.4394
+[20:46:39.492] epoch 109 average loss: 0.4331
+[20:48:37.185] epoch 110 average loss: 0.4357
+[20:48:43.944] epoch 110 average validation dice: 0.7552 average validation loss: 0.4408
+[20:50:41.412] epoch 111 average loss: 0.4371
+[20:52:39.113] epoch 112 average loss: 0.4401
+[20:52:45.873] epoch 112 average validation dice: 0.7606 average validation loss: 0.4387
+[20:52:45.903] saved model at current epoch: 112, current best mean dice: 0.7606 at epoch: 112 validation_loss:0.4387
+[20:54:43.060] epoch 113 average loss: 0.4365
+[20:56:40.730] epoch 114 average loss: 0.4359
+[20:56:47.496] epoch 114 average validation dice: 0.7547 average validation loss: 0.4398
+[20:58:45.745] epoch 115 average loss: 0.4371
+[21:00:43.419] epoch 116 average loss: 0.4347
+[21:00:50.160] epoch 116 average validation dice: 0.7554 average validation loss: 0.4396
+[21:02:47.799] epoch 117 average loss: 0.4344
+[21:04:45.137] epoch 118 average loss: 0.4342
+[21:04:51.877] epoch 118 average validation dice: 0.7567 average validation loss: 0.4406
+[21:06:48.676] epoch 119 average loss: 0.4313
+[21:08:46.313] epoch 120 average loss: 0.4307
+[21:08:53.047] epoch 120 average validation dice: 0.7649 average validation loss: 0.4369
+[21:08:53.073] saved model at current epoch: 120, current best mean dice: 0.7649 at epoch: 120 validation_loss:0.4369
+[21:10:50.350] epoch 121 average loss: 0.4356
+[21:12:47.380] epoch 122 average loss: 0.4360
+[21:12:54.296] epoch 122 average validation dice: 0.7591 average validation loss: 0.4382
+[21:14:52.886] epoch 123 average loss: 0.4377
+[21:16:50.238] epoch 124 average loss: 0.4344
+[21:16:57.184] epoch 124 average validation dice: 0.7523 average validation loss: 0.4409
+[21:18:53.907] epoch 125 average loss: 0.4266
+[21:20:24.546] epoch 126 average loss: 0.4300
+[21:20:26.432] epoch 126 average validation dice: 0.7587 average validation loss: 0.4404
+[21:21:33.067] epoch 127 average loss: 0.4306
+[21:22:39.028] epoch 128 average loss: 0.4348
+[21:22:40.951] epoch 128 average validation dice: 0.7533 average validation loss: 0.4413
+[21:23:47.092] epoch 129 average loss: 0.4345
+[21:24:52.929] epoch 130 average loss: 0.4322
+[21:24:54.841] epoch 130 average validation dice: 0.7532 average validation loss: 0.4405
+[21:26:01.013] epoch 131 average loss: 0.4288
+[21:27:07.897] epoch 132 average loss: 0.4297
+[21:27:09.806] epoch 132 average validation dice: 0.7608 average validation loss: 0.4382
+[21:28:16.119] epoch 133 average loss: 0.4345
+[21:29:22.772] epoch 134 average loss: 0.4310
+[21:29:24.678] epoch 134 average validation dice: 0.7541 average validation loss: 0.4391
+[21:30:31.355] epoch 135 average loss: 0.4344
+[21:31:37.362] epoch 136 average loss: 0.4308
+[21:31:39.312] epoch 136 average validation dice: 0.7669 average validation loss: 0.4363
+[21:31:39.336] saved model at current epoch: 136, current best mean dice: 0.7669 at epoch: 136 validation_loss:0.4363
+[21:32:45.310] epoch 137 average loss: 0.4316
+[21:33:51.482] epoch 138 average loss: 0.4299
+[21:33:53.399] epoch 138 average validation dice: 0.7695 average validation loss: 0.4350
+[21:33:53.423] saved model at current epoch: 138, current best mean dice: 0.7695 at epoch: 138 validation_loss:0.4350
+[21:35:00.246] epoch 139 average loss: 0.4346
+[21:36:06.380] epoch 140 average loss: 0.4285
+[21:36:08.278] epoch 140 average validation dice: 0.7671 average validation loss: 0.4362
+[21:37:13.904] epoch 141 average loss: 0.4225
+[21:38:19.509] epoch 142 average loss: 0.4279
+[21:38:21.408] epoch 142 average validation dice: 0.7603 average validation loss: 0.4389
+[21:39:27.242] epoch 143 average loss: 0.4256
+[21:40:33.908] epoch 144 average loss: 0.4293
+[21:40:35.804] epoch 144 average validation dice: 0.7675 average validation loss: 0.4366
+[21:41:41.856] epoch 145 average loss: 0.4277
+[21:42:48.190] epoch 146 average loss: 0.4306
+[21:42:50.070] epoch 146 average validation dice: 0.7688 average validation loss: 0.4356
+[21:43:56.220] epoch 147 average loss: 0.4270
+[21:45:02.639] epoch 148 average loss: 0.4257
+[21:45:04.529] epoch 148 average validation dice: 0.7658 average validation loss: 0.4350
+[21:46:10.523] epoch 149 average loss: 0.4258
+[21:47:16.359] epoch 150 average loss: 0.4285
+[21:47:18.272] epoch 150 average validation dice: 0.7640 average validation loss: 0.4358
+[21:48:24.299] epoch 151 average loss: 0.4238
+[21:49:30.267] epoch 152 average loss: 0.4226
+[21:49:32.151] epoch 152 average validation dice: 0.7720 average validation loss: 0.4344
+[21:49:32.173] saved model at current epoch: 152, current best mean dice: 0.7720 at epoch: 152 validation_loss:0.4344
+[21:50:38.039] epoch 153 average loss: 0.4254
+[21:51:44.077] epoch 154 average loss: 0.4286
+[21:51:45.953] epoch 154 average validation dice: 0.7664 average validation loss: 0.4372
+[21:52:52.296] epoch 155 average loss: 0.4317
+[21:53:58.261] epoch 156 average loss: 0.4235
+[21:54:00.137] epoch 156 average validation dice: 0.7700 average validation loss: 0.4344
+[21:55:06.069] epoch 157 average loss: 0.4263
+[21:56:12.279] epoch 158 average loss: 0.4257
+[21:56:14.174] epoch 158 average validation dice: 0.7665 average validation loss: 0.4362
+[21:57:20.587] epoch 159 average loss: 0.4282
+[21:58:26.623] epoch 160 average loss: 0.4252
+[21:58:28.518] epoch 160 average validation dice: 0.7644 average validation loss: 0.4367
+[21:59:34.716] epoch 161 average loss: 0.4314
+[22:00:40.926] epoch 162 average loss: 0.4248
+[22:00:42.837] epoch 162 average validation dice: 0.7738 average validation loss: 0.4332
+[22:00:42.861] saved model at current epoch: 162, current best mean dice: 0.7738 at epoch: 162 validation_loss:0.4332
+[22:01:48.826] epoch 163 average loss: 0.4250
+[22:02:54.424] epoch 164 average loss: 0.4264
+[22:02:56.334] epoch 164 average validation dice: 0.7649 average validation loss: 0.4361
+[22:04:02.123] epoch 165 average loss: 0.4251
+[22:05:08.364] epoch 166 average loss: 0.4216
+[22:05:10.258] epoch 166 average validation dice: 0.7725 average validation loss: 0.4333
+[22:06:17.374] epoch 167 average loss: 0.4303
+[22:07:23.242] epoch 168 average loss: 0.4250
+[22:07:25.125] epoch 168 average validation dice: 0.7728 average validation loss: 0.4336
+[22:08:30.991] epoch 169 average loss: 0.4279
+[22:09:37.223] epoch 170 average loss: 0.4246
+[22:09:39.107] epoch 170 average validation dice: 0.7617 average validation loss: 0.4383
+[22:10:45.711] epoch 171 average loss: 0.4273
+[22:11:51.731] epoch 172 average loss: 0.4267
+[22:11:53.618] epoch 172 average validation dice: 0.7744 average validation loss: 0.4329
+[22:11:53.639] saved model at current epoch: 172, current best mean dice: 0.7744 at epoch: 172 validation_loss:0.4329
+[22:12:59.716] epoch 173 average loss: 0.4230
+[22:14:05.766] epoch 174 average loss: 0.4211
+[22:14:07.632] epoch 174 average validation dice: 0.7736 average validation loss: 0.4327
+[22:15:13.633] epoch 175 average loss: 0.4206
+[22:16:20.379] epoch 176 average loss: 0.4215
+[22:16:22.260] epoch 176 average validation dice: 0.7733 average validation loss: 0.4337
+[22:17:28.517] epoch 177 average loss: 0.4243
+[22:18:35.097] epoch 178 average loss: 0.4249
+[22:18:36.969] epoch 178 average validation dice: 0.7655 average validation loss: 0.4355
+[22:19:42.622] epoch 179 average loss: 0.4240
+[22:20:48.920] epoch 180 average loss: 0.4226
+[22:20:50.801] epoch 180 average validation dice: 0.7739 average validation loss: 0.4326
+[22:21:56.667] epoch 181 average loss: 0.4254
+[22:23:03.192] epoch 182 average loss: 0.4231
+[22:23:05.096] epoch 182 average validation dice: 0.7633 average validation loss: 0.4361
+[22:24:11.247] epoch 183 average loss: 0.4244
+[22:25:17.384] epoch 184 average loss: 0.4195
+[22:25:19.262] epoch 184 average validation dice: 0.7746 average validation loss: 0.4325
+[22:25:19.290] saved model at current epoch: 184, current best mean dice: 0.7746 at epoch: 184 validation_loss:0.4325
+[22:26:25.134] epoch 185 average loss: 0.4194
+[22:27:31.690] epoch 186 average loss: 0.4231
+[22:27:33.583] epoch 186 average validation dice: 0.7726 average validation loss: 0.4324
+[22:28:39.781] epoch 187 average loss: 0.4202
+[22:29:45.553] epoch 188 average loss: 0.4225
+[22:29:47.455] epoch 188 average validation dice: 0.7686 average validation loss: 0.4345
+[22:30:53.955] epoch 189 average loss: 0.4242
+[22:32:00.138] epoch 190 average loss: 0.4232
+[22:32:02.035] epoch 190 average validation dice: 0.7662 average validation loss: 0.4339
+[22:33:07.840] epoch 191 average loss: 0.4195
+[22:34:13.672] epoch 192 average loss: 0.4220
+[22:34:15.594] epoch 192 average validation dice: 0.7765 average validation loss: 0.4314
+[22:34:15.623] saved model at current epoch: 192, current best mean dice: 0.7765 at epoch: 192 validation_loss:0.4314
+[22:35:21.544] epoch 193 average loss: 0.4218
+[22:36:29.227] epoch 194 average loss: 0.4249
+[22:36:31.177] epoch 194 average validation dice: 0.7682 average validation loss: 0.4345
+[22:37:37.679] epoch 195 average loss: 0.4224
+[22:38:44.763] epoch 196 average loss: 0.4204
+[22:38:46.673] epoch 196 average validation dice: 0.7703 average validation loss: 0.4341
+[22:40:24.777] epoch 197 average loss: 0.4211
+[22:41:34.297] epoch 198 average loss: 0.4226
+[22:41:37.260] epoch 198 average validation dice: 0.7740 average validation loss: 0.4343
+[22:42:56.679] epoch 199 average loss: 0.4188
+[22:44:14.577] epoch 200 average loss: 0.4228
+[22:44:18.653] epoch 200 average validation dice: 0.7745 average validation loss: 0.4321
+[22:45:48.015] epoch 201 average loss: 0.4187
+[22:47:42.070] epoch 202 average loss: 0.4214
+[22:47:48.941] epoch 202 average validation dice: 0.7752 average validation loss: 0.4317
+[22:49:46.623] epoch 203 average loss: 0.4223
+[22:51:44.260] epoch 204 average loss: 0.4242
+[22:51:51.049] epoch 204 average validation dice: 0.7756 average validation loss: 0.4317
+[22:53:47.904] epoch 205 average loss: 0.4205
+[22:55:44.918] epoch 206 average loss: 0.4192
+[22:55:51.719] epoch 206 average validation dice: 0.7748 average validation loss: 0.4316
+[22:58:04.545] epoch 207 average loss: 0.4195
+[23:00:11.431] epoch 208 average loss: 0.4189
+[23:00:18.214] epoch 208 average validation dice: 0.7797 average validation loss: 0.4302
+[23:00:18.249] saved model at current epoch: 208, current best mean dice: 0.7797 at epoch: 208 validation_loss:0.4302
+[23:02:33.373] epoch 209 average loss: 0.4209
+[23:04:41.094] epoch 210 average loss: 0.4179
+[23:04:53.333] epoch 210 average validation dice: 0.7723 average validation loss: 0.4329
+[23:07:04.234] epoch 211 average loss: 0.4177
+[23:09:23.898] epoch 212 average loss: 0.4251
+[23:09:30.683] epoch 212 average validation dice: 0.7716 average validation loss: 0.4324
+[23:11:36.876] epoch 213 average loss: 0.4229
+[23:13:44.708] epoch 214 average loss: 0.4228
+[23:13:51.704] epoch 214 average validation dice: 0.7769 average validation loss: 0.4282
+[23:15:50.779] epoch 215 average loss: 0.4152
+[23:17:48.303] epoch 216 average loss: 0.4088
+[23:17:55.286] epoch 216 average validation dice: 0.7676 average validation loss: 0.3987
+[23:19:52.903] epoch 217 average loss: 0.3256
+[23:21:49.746] epoch 218 average loss: 0.1505
+[23:21:56.681] epoch 218 average validation dice: 0.7364 average validation loss: 0.1120
+[23:23:53.520] epoch 219 average loss: 0.0899
+[23:25:51.105] epoch 220 average loss: 0.0741
+[23:25:58.060] epoch 220 average validation dice: 0.7547 average validation loss: 0.0800
+[23:27:55.253] epoch 221 average loss: 0.0646
+[23:29:52.096] epoch 222 average loss: 0.0757
+[23:29:59.039] epoch 222 average validation dice: 0.7612 average validation loss: 0.0752
+[23:31:27.942] epoch 223 average loss: 0.0595
+[23:32:33.741] epoch 224 average loss: 0.0607
+[23:32:35.662] epoch 224 average validation dice: 0.7645 average validation loss: 0.0719
+[23:33:41.916] epoch 225 average loss: 0.0622
+[23:34:48.359] epoch 226 average loss: 0.0586
+[23:34:50.251] epoch 226 average validation dice: 0.7699 average validation loss: 0.0694
+[23:35:55.979] epoch 227 average loss: 0.0700
+[23:37:01.825] epoch 228 average loss: 0.0696
+[23:37:03.742] epoch 228 average validation dice: 0.7627 average validation loss: 0.0731
+[23:38:09.493] epoch 229 average loss: 0.0624
+[23:39:16.038] epoch 230 average loss: 0.0554
+[23:39:17.918] epoch 230 average validation dice: 0.7740 average validation loss: 0.0674
+[23:40:23.569] epoch 231 average loss: 0.0570
+[23:41:29.634] epoch 232 average loss: 0.0539
+[23:41:31.537] epoch 232 average validation dice: 0.7746 average validation loss: 0.0672
+[23:42:37.615] epoch 233 average loss: 0.0548
+[23:43:43.443] epoch 234 average loss: 0.0577
+[23:43:45.345] epoch 234 average validation dice: 0.7666 average validation loss: 0.0701
+[23:44:51.242] epoch 235 average loss: 0.0569
+[23:45:57.816] epoch 236 average loss: 0.0556
+[23:45:59.741] epoch 236 average validation dice: 0.7699 average validation loss: 0.0695
+[23:47:06.081] epoch 237 average loss: 0.0591
+[23:48:12.839] epoch 238 average loss: 0.0595
+[23:48:14.739] epoch 238 average validation dice: 0.7730 average validation loss: 0.0674
+[23:49:21.728] epoch 239 average loss: 0.0538
+[23:50:28.090] epoch 240 average loss: 0.0519
+[23:50:29.993] epoch 240 average validation dice: 0.7722 average validation loss: 0.0681
+[23:51:36.093] epoch 241 average loss: 0.0595
+[23:52:42.431] epoch 242 average loss: 0.0623
+[23:52:44.352] epoch 242 average validation dice: 0.7671 average validation loss: 0.0704
+[23:53:50.325] epoch 243 average loss: 0.0605
+[23:54:56.434] epoch 244 average loss: 0.0523
+[23:54:58.336] epoch 244 average validation dice: 0.7739 average validation loss: 0.0678
+[23:56:04.641] epoch 245 average loss: 0.0541
+[23:57:10.765] epoch 246 average loss: 0.0535
+[23:57:12.669] epoch 246 average validation dice: 0.7756 average validation loss: 0.0666
+[23:58:19.134] epoch 247 average loss: 0.0555
+[23:59:25.962] epoch 248 average loss: 0.0534
+[23:59:27.868] epoch 248 average validation dice: 0.7750 average validation loss: 0.0676
+[00:00:34.324] epoch 249 average loss: 0.0503
+[00:01:40.754] epoch 250 average loss: 0.0534
+[00:01:42.653] epoch 250 average validation dice: 0.7747 average validation loss: 0.0675
+[00:02:48.310] epoch 251 average loss: 0.0543
+[00:03:54.341] epoch 252 average loss: 0.0518
+[00:03:56.246] epoch 252 average validation dice: 0.7740 average validation loss: 0.0682
+[00:05:01.960] epoch 253 average loss: 0.0473
+[00:06:08.043] epoch 254 average loss: 0.0508
+[00:06:09.952] epoch 254 average validation dice: 0.7723 average validation loss: 0.0675
+[00:07:15.962] epoch 255 average loss: 0.0521
+[00:08:22.115] epoch 256 average loss: 0.0521
+[00:08:24.018] epoch 256 average validation dice: 0.7767 average validation loss: 0.0659
+[00:09:30.257] epoch 257 average loss: 0.0542
+[00:10:36.692] epoch 258 average loss: 0.0615
+[00:10:38.594] epoch 258 average validation dice: 0.7790 average validation loss: 0.0649
+[00:11:44.640] epoch 259 average loss: 0.0540
+[00:12:50.694] epoch 260 average loss: 0.0595
+[00:12:52.614] epoch 260 average validation dice: 0.7617 average validation loss: 0.0729
+[00:13:58.585] epoch 261 average loss: 0.0586
+[00:15:04.490] epoch 262 average loss: 0.0539
+[00:15:06.375] epoch 262 average validation dice: 0.7714 average validation loss: 0.0687
+[00:16:11.969] epoch 263 average loss: 0.0506
+[00:17:18.406] epoch 264 average loss: 0.0520
+[00:17:20.329] epoch 264 average validation dice: 0.7808 average validation loss: 0.0644
+[00:17:20.387] saved model at current epoch: 264, current best mean dice: 0.7808 at epoch: 264 validation_loss:0.0644
+[00:18:26.190] epoch 265 average loss: 0.0551
+[00:19:32.341] epoch 266 average loss: 0.0568
+[00:19:34.263] epoch 266 average validation dice: 0.7704 average validation loss: 0.0685
+[00:20:40.880] epoch 267 average loss: 0.0520
+[00:21:47.185] epoch 268 average loss: 0.0498
+[00:21:49.105] epoch 268 average validation dice: 0.7759 average validation loss: 0.0661
+[00:22:55.130] epoch 269 average loss: 0.0532
+[00:24:00.897] epoch 270 average loss: 0.0519
+[00:24:02.834] epoch 270 average validation dice: 0.7808 average validation loss: 0.0639
+[00:25:09.245] epoch 271 average loss: 0.0490
+[00:26:15.368] epoch 272 average loss: 0.0542
+[00:26:17.288] epoch 272 average validation dice: 0.7801 average validation loss: 0.0651
+[00:27:23.484] epoch 273 average loss: 0.0496
+[00:28:29.508] epoch 274 average loss: 0.0519
+[00:28:31.408] epoch 274 average validation dice: 0.7761 average validation loss: 0.0664
+[00:29:37.997] epoch 275 average loss: 0.0558
+[00:30:43.801] epoch 276 average loss: 0.0515
+[00:30:45.711] epoch 276 average validation dice: 0.7794 average validation loss: 0.0649
+[00:31:51.862] epoch 277 average loss: 0.0503
+[00:32:57.995] epoch 278 average loss: 0.0567
+[00:32:59.894] epoch 278 average validation dice: 0.7748 average validation loss: 0.0672
+[00:34:06.120] epoch 279 average loss: 0.0520
+[00:35:12.334] epoch 280 average loss: 0.0506
+[00:35:14.261] epoch 280 average validation dice: 0.7782 average validation loss: 0.0659
+[00:36:20.551] epoch 281 average loss: 0.0522
+[00:37:27.019] epoch 282 average loss: 0.0511
+[00:37:28.931] epoch 282 average validation dice: 0.7774 average validation loss: 0.0654
+[00:38:35.173] epoch 283 average loss: 0.0519
+[00:39:41.464] epoch 284 average loss: 0.0551
+[00:39:43.363] epoch 284 average validation dice: 0.7820 average validation loss: 0.0642
+[00:39:43.412] saved model at current epoch: 284, current best mean dice: 0.7820 at epoch: 284 validation_loss:0.0642
+[00:40:49.839] epoch 285 average loss: 0.0532
+[00:41:55.635] epoch 286 average loss: 0.0466
+[00:41:57.545] epoch 286 average validation dice: 0.7763 average validation loss: 0.0678
+[00:43:04.105] epoch 287 average loss: 0.0494
+[00:44:10.937] epoch 288 average loss: 0.0519
+[00:44:12.880] epoch 288 average validation dice: 0.7752 average validation loss: 0.0671
+[00:45:18.465] epoch 289 average loss: 0.0467
+[00:46:24.764] epoch 290 average loss: 0.0507
+[00:46:26.684] epoch 290 average validation dice: 0.7820 average validation loss: 0.0648
+[00:47:33.463] epoch 291 average loss: 0.0527
+[00:48:39.713] epoch 292 average loss: 0.0495
+[00:48:41.633] epoch 292 average validation dice: 0.7830 average validation loss: 0.0633
+[00:48:41.662] saved model at current epoch: 292, current best mean dice: 0.7830 at epoch: 292 validation_loss:0.0633
+[00:49:47.536] epoch 293 average loss: 0.0504
+[00:50:53.584] epoch 294 average loss: 0.0473
+[00:50:55.494] epoch 294 average validation dice: 0.7798 average validation loss: 0.0655
+[00:52:01.458] epoch 295 average loss: 0.0473
+[00:53:07.424] epoch 296 average loss: 0.0553
+[00:53:09.325] epoch 296 average validation dice: 0.7788 average validation loss: 0.0648
+[00:54:16.584] epoch 297 average loss: 0.0537
+[00:55:23.329] epoch 298 average loss: 0.0499
+[00:55:25.225] epoch 298 average validation dice: 0.7819 average validation loss: 0.0644
+[00:56:31.050] epoch 299 average loss: 0.0497
+[00:57:36.878] epoch 300 average loss: 0.0470
+[00:57:38.796] epoch 300 average validation dice: 0.7789 average validation loss: 0.0653
+[00:57:38.831] train completed in 22515.4808 seconds best_metric: 0.7830 at epoch: 292

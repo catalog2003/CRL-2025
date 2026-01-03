@@ -1,0 +1,28 @@
+[15:58:52.701] Namespace(cfg='config.yml', n_gpu=2, deterministic=1, seed=1234, device='cuda')
+[15:58:52.701] <utils.Config object at 0x00000215525D15D0>
+[15:58:52.976] total_trainable_parameters: 4474083
+[16:05:24.586] Namespace(cfg='config.yml', n_gpu=2, deterministic=1, seed=1234, device='cuda')
+[16:05:24.586] <utils.Config object at 0x000002B4C60D14B0>
+[16:05:24.699] total_trainable_parameters: 4474083
+[16:06:49.123] Namespace(cfg='config.yml', n_gpu=2, deterministic=1, seed=1234, device='cuda')
+[16:06:49.123] <utils.Config object at 0x000001C0F242D510>
+[16:06:49.313] total_trainable_parameters: 4474083
+[16:10:50.135] Namespace(cfg='config.yml', n_gpu=2, deterministic=1, seed=1234, device='cuda')
+[16:10:50.136] <utils.Config object at 0x0000024664F11630>
+[16:10:50.305] total_trainable_parameters: 4474083
+[16:10:50.311] No test samples processed — dice_list is empty.
+[16:13:00.406] Namespace(cfg='config.yml', n_gpu=2, deterministic=1, seed=1234, device='cuda')
+[16:13:00.407] <utils.Config object at 0x00000210FEC095D0>
+[16:13:00.565] total_trainable_parameters: 4474083
+[16:14:42.674] Namespace(cfg='config.yml', n_gpu=2, deterministic=1, seed=1234, device='cuda')
+[16:14:42.674] <utils.Config object at 0x000001D9A086D690>
+[16:14:42.860] total_trainable_parameters: 4474083
+[17:03:20.806] Namespace(cfg='config.yml', n_gpu=2, deterministic=1, seed=1234, device='cuda')
+[17:03:20.806] <utils.Config object at 0x000001BBA3C4D6C0>
+[17:03:20.927] total_trainable_parameters: 4474083
+[17:05:06.096] Namespace(cfg='config.yml', n_gpu=2, deterministic=1, seed=1234, device='cuda')
+[17:05:06.096] <utils.Config object at 0x000002B72F0B1690>
+[17:05:06.222] total_trainable_parameters: 4474083
+[17:07:38.224] Namespace(cfg='config.yml', n_gpu=2, deterministic=1, seed=1234, device='cuda')
+[17:07:38.224] <utils.Config object at 0x000002DD41AF9690>
+[17:07:38.329] total_trainable_parameters: 4474083
